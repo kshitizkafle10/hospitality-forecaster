@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data / databases (regenerate from code; keep the repo small)
+*.db
+*.sqlite
+*.sqlite3
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated package metadata
+*.egg-info/
